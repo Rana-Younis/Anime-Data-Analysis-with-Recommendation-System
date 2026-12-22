@@ -1,6 +1,6 @@
 # 🎬 Anime Data Analysis & Recommendation System
 
-## 👤 Prepared by: Rana Yasser
+## 👤 Prepared by: Rana Yasser Younis
 **Data Analyst | Ain Shams University Graduate**
 
 ---
