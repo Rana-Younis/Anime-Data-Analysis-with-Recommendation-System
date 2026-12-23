@@ -36,3 +36,13 @@ This project explores a dataset of 17,562 anime titles to understand what is ass
 
 ## 🧹 Data Notes
 29% of titles have no score and are excluded from score-based analysis and modeling.
+
+## ▶️ How to Run
+1. Download `anime.csv` and place it in the same folder as the notebook.
+2. Install the libraries: `pip install pandas numpy matplotlib seaborn scikit-learn`
+3. Open the notebook and run all cells.
+
+
+
+
+
