@@ -1,42 +1,38 @@
 # 🎬 Anime Data Analysis & Recommendation System
 
-## 👤 Prepared by: Rana Yasser Younis
-**Data Analyst | Ain Shams University Graduate**
-
----
+**👤 Prepared by:** Rana Yasser Younis
+Data Analyst | Ain Shams University Graduate
 
 ## 🚀 Project Overview
-This project aims to bridge the gap between complex anime metadata and actionable insights. By analyzing thousands of titles, we uncover what makes an anime successful and build tools to help users discover their next favorite show.
+This project explores a dataset of 17,562 anime titles to understand what is associated with higher scores and popularity, predict scores, and recommend similar shows.
 
 ## 🛠️ Tech Stack
-*   **Language:** Python
-*   **Data Manipulation:** Pandas, NumPy
-*   **Visualization:** Matplotlib, Seaborn
-*   **Machine Learning:** Scikit-learn (Random Forest, Gradient Boosting)
-*   **NLP & Similarity:** TfidfVectorizer, Cosine Similarity
-
----
+- **Language:** Python
+- **Data Manipulation:** Pandas, NumPy
+- **Visualization:** Matplotlib, Seaborn
+- **Machine Learning:** Scikit-learn (Gradient Boosting)
+- **Text Processing & Similarity:** TfidfVectorizer, Cosine Similarity
 
 ## 📊 Key Features
 
-### 1. Exploratory Data Analysis (EDA)
-*   **Source Impact:** Identified how source materials (Manga, Light Novels) influence final ratings.
-*   **Studio Performance:** Ranked top-performing studios based on average user scores.
-*   **Trend Analysis:** Visualized the distribution of genres and demographics (PG-13, R, etc.).
+### 1. Exploratory Data Analysis
+- **Source Impact:** Compared average scores across source materials.
+- **Studio Performance:** Ranked studios with more than 30 scored titles.
+- **Audience & Trends:** Analyzed content ratings, scores over the years, and genre popularity.
 
-### 2. Predictive Modeling
-*   Built a regression pipeline to predict **Anime Scores**.
-*   Compared **Random Forest** and **Gradient Boosting** models.
-*   Achieved a reliable prediction rate by engineering features like popularity, type, and source.
+### 2. Score Prediction
+- Built a Gradient Boosting regression pipeline.
+- Used only information known before release: type, source, rating, studio and episode count.
+- Test R²: **0.48**.
 
-### 3. Smart Recommendation System
-*   Developed a **Content-Based Filter** using the anime's "Genre DNA."
-*   Utilized **TF-IDF Vectorization** to process textual data.
-*   Implemented **Cosine Similarity** to find and rank the most similar titles to any given anime.
-
----
+### 3. Recommendation System
+- Content-based filtering on genres using TF-IDF and cosine similarity.
 
 ## 📈 Key Insights
-*   **Quality vs. Popularity:** High popularity doesn't always guarantee a top-tier score, but specific studios consistently deliver high-quality content.
-*   **Data Cleaning:** Handled extensive missing values and "Unknown" entries to ensure model stability.
-*   **Feature Importance:** Popularity and Source were among the strongest predictors of an anime's success.
+- Light novel (7.06), Manga (6.92) and Novel (6.86) adaptations have the highest average scores.
+- Wit Studio, Bones and White Fox lead the studio ranking, with small gaps.
+- 72% of the most-followed quarter of scored anime score above 7.
+- About 71% of rated titles are PG-13 or G.
+
+## 🧹 Data Notes
+29% of titles have no score and are excluded from score-based analysis and modeling.
