@@ -1,7 +1,7 @@
 # 🎬 Anime Data Analysis & Recommendation System
 
-**👤 Prepared by:** Rana Yasser Younis
-Data Analyst | Ain Shams University Graduate
+## 👤 Prepared by: Rana Younis
+**Data Analyst | Ain Shams University Graduate**
 
 ## 🚀 Project Overview
 This project explores a dataset of 17,562 anime titles to understand what is associated with higher scores and popularity, predict scores, and recommend similar shows.
